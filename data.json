@@ -1,0 +1,40 @@
+{
+  "vehicules": [
+    {
+      "id": "1",
+      "plateNumber": "123-ABC",
+      "type": "voiture",
+      "entryTime": "2026-01-06T08:00:00Z",
+      "exitTime": "2026-01-06T10:00:00Z",
+      "slotNumber": 1
+    }
+   
+  ],
+  "places": [
+    {
+      "id": "1",
+      "number": 1,
+      "occupied": true
+    },
+     {
+      "id": "2",
+      "number": 2,
+      "occupied": true
+    },
+    {
+      "id": "3",
+      "number": 3,
+      "occupied": false
+    },
+    {
+      "id": "4",
+      "number": 4,
+      "occupied": true
+    },
+    {
+      "id": "5",
+      "number": 5,
+      "occupied": false
+    }
+  ]
+}
